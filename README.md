@@ -25,6 +25,7 @@ Rough-Volatility-Models/
 │
 ├── tests/
 ├── figures/
+├── outputs/
 ├── README.md
 ├── REPORT.md
 └── requirements.txt
